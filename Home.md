@@ -14,7 +14,7 @@
 ```
 % git clone git@github.com:SWITCHSCIENCE/arduinohistory.github.io.git
 % cd arduinohistory
-% jekyll serve --watch
+% jekyll serve --watch --incremental
 Configuration file: /home/sgk/arduinohistory/_config.yml
             Source: /home/sgk/arduinohistory
        Destination: /home/sgk/arduinohistory/_site
