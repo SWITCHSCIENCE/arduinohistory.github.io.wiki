@@ -18,7 +18,7 @@
 Configuration file: /home/sgk/arduinohistory/_config.yml
             Source: /home/sgk/arduinohistory
        Destination: /home/sgk/arduinohistory/_site
- Incremental build: disabled. Enable with --incremental
+ Incremental build: enabled
       Generating... 
                     done in 1.051 seconds.
  Auto-regeneration: enabled for '/home/sgk/arduinohistory'
